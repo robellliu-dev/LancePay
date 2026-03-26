@@ -125,3 +125,10 @@ To manually test the auto-cancellation cron locally, run:
 ```bash
 curl -H "Authorization: Bearer YOUR_CRON_SECRET" http://localhost:3000/api/cron/cancel-overdue-invoices
 ```
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-26
